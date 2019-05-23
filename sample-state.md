@@ -1,0 +1,91 @@
+```js
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "orenshaf",
+        imageUrl: "https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/09/12/11/naturo-monkey-selfie.jpg?w968h681",
+        tracks: [44, 36]
+      },
+      2: {
+        id: 2,
+        username: "eric",
+        imageUrl: "https://theadsgroup.com/content/uploads/2012/12/unicorn-wallpaper.jpg",
+        tracks: []
+      },
+      3: {
+        id: 3,
+        username: "migratingClock",
+        imageUrl: null,
+        tracks: [13]
+      },
+    },
+    tracks: {
+      44: {
+        id: 44,
+        title: "get money",
+        track_url: "madgoodsong.mp3",
+        image_url: null,
+        genre: "pop",
+        private: true,
+        user_id: 1,
+        trackComments: [996,995,994,993,992] //not sure if i need this AND trackComments entity   
+      },
+      13: {
+        id: 13,
+        title: "blah",
+        track_url: "ehhsong.mp3",
+        image_url: "https://images-na.ssl-images-amazon.com/images/I/71rllRTWa8L._SY355_.jpg",
+        genre: "none",
+        private: false,
+        user_id: 3,
+      },
+    },
+    trackComments: {
+      1: {
+        id: 1,
+        body: "sick",
+        track_id: 1, //not sure if i need this either because I'll only get all the comments once i have the track
+        track_time: 02:40,
+      },
+      2: {
+        id: 2,
+        body: "amazing",
+        track_id: 1,
+        track_time: 00:42,
+      },
+      3: {
+        id: 300,
+        body: "ehh",
+        track_id: 1,
+        track_time: 01:13,
+      },
+    }
+  },
+  commentReplies: {
+      1: {
+        id: 300,
+        body: "ehh",
+        track_id: 1,
+        track_time: 01:13,
+      },
+      2: {
+        id: 300,
+        body: "ehh",
+        track_id: 1,
+        track_time: 01:13,
+      },
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    trackForm: ["Track title cannot be blank", "Track id cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
+// not sure if I should fetch ALL comments and render as needed or fetch comments as users hover over. On comments page only 10-12 comments are shown at a time, but under the songwave comments are rendered as small pictures of users.
+```

@@ -6,9 +6,9 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `image_url`       | string    |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `image_url`       | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -33,10 +33,11 @@
 + index on `user_id`
 + index on `genre`
   
-## `track comments`
+## `track_comments`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `body`            | text      | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `track_id`        | integer   | not null, indexed, foreign key |
 | `track_time`      | time      | not null, foreign key          |             
@@ -47,6 +48,22 @@
 + `track_id` references `tracks`
 + index on `user_id`
 + index on `track_id`
++ dependent on `track`
+
+## `comment replies`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `body`            | text      | not null                       |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `parent_cmt_id`   | integer   | foreign key                    |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `parent_cmt_id` references `track_comments`
++ index on `user_id`
++ index on `parent_cmt_id`
 
 
 ## `likes`

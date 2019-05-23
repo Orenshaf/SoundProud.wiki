@@ -21,11 +21,12 @@ SoundProud, a Soundcloud clone, is a music and audio platform that allows users 
 
 ### 5. Comments (06/03/2019, 2 days)
   + Logged in users can post comments on specific times of a track
+  + Logged in users can post comments on comments
   + Logged in users can only delete comments on their tracks
   + Logged in users can read comments
 
 ### 6. User Pages (06/05/2019, 2 days)
-  + Users can see their tracks, albums, playlists, and reposts
+  + Users can see their liked tracks, albums, playlists, and reposts
 
 ### 7. Wave Form (BONUS!)
   + Tracks have wave forms
@@ -34,9 +35,7 @@ SoundProud, a Soundcloud clone, is a music and audio platform that allows users 
   + Logged in users can make playlists
   
 ### 9. Likes (BONUS!)
-  + Logged in users can post comments
-  + Logged in users can only delete their comments
-  + Logged in users can read comments
+  + Logged in users can like a track which adds it to their page
 
 
 ### FINALLY. Production README (06/06/2019, 0.5 days)
