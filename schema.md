@@ -26,7 +26,6 @@
 | `genre`              | string    | default: none, indexed         |
 | `private`            | boolean   | default: false                 |
 | `user_id`            | integer   | not null, indexed, foreign key |
-| `likes`              | integer   | default: 0                     |  
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
