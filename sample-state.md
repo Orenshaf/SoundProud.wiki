@@ -1,6 +1,7 @@
 ```js
 {
   entities: {
+
     users: {
       1: {
         id: 1,
@@ -21,6 +22,7 @@
         tracks: [13]
       },
     },
+
     tracks: {
       44: {
         id: 44,
@@ -29,8 +31,7 @@
         image_url: null,
         genre: "pop",
         private: true,
-        user_id: 1,
-        trackComments: [996,995,994,993,992] //not sure if i need this AND trackComments entity   
+        user_id: 1, 
       },
       13: {
         id: 13,
@@ -42,6 +43,7 @@
         user_id: 3,
       },
     },
+
     trackComments: {
       1: {
         id: 1,
@@ -61,30 +63,32 @@
         track_id: 1,
         track_time: 01:13,
       },
-    }
-  },
-  commentReplies: {
+    },
+
+    commentReplies: {
       1: {
-        id: 300,
-        body: "ehh",
-        track_id: 1,
-        track_time: 01:13,
+        id: 2,
+        user_id: 123,
+        body: "you're wrong",
       },
       2: {
-        id: 300,
-        body: "ehh",
-        track_id: 1,
-        track_time: 01:13,
+        id: 2,
+        user_id: 456,
+        body: "this song is definitely not trash",
       },
-    }
+    },
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["That profile url does not exist", "This password is incorrect."],
+    signup: ["Enter a valid email address or profile URL.", "Enter a password."]
     trackForm: ["Track title cannot be blank", "Track id cannot be blank"],
   },
+
   session: { currentUserId: 25 }
 }
 // not sure if I should fetch ALL comments and render as needed or fetch comments as users hover over. On comments page only 10-12 comments are shown at a time, but under the songwave comments are rendered as small pictures of users.

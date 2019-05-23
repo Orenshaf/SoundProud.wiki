@@ -21,8 +21,9 @@ SoundProud, a Soundcloud clone, is a music and audio platform that allows users 
 
 ### 5. Comments (06/03/2019, 2 days)
   + Logged in users can post comments on specific times of a track
-  + Logged in users can post comments on comments
-  + Logged in users can only delete comments on their tracks
+  + Logged in users can reply to comments
+  + Logged in users can delete comments on their tracks
+  + Logged in users can delete their own comments
   + Logged in users can read comments
 
 ### 6. User Pages (06/05/2019, 2 days)
