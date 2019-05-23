@@ -26,6 +26,7 @@
 | `genre`              | string    | default: none, indexed         |
 | `private`            | boolean   | default: false                 |
 | `user_id`            | integer   | not null, indexed, foreign key |
+| `likes`              | integer   | default: 0                     |  
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -64,6 +65,7 @@
 + `parent_cmt_id` references `track_comments`
 + index on `user_id`
 + index on `parent_cmt_id`
++ dependent on `parent_cmt_id`
 
 
 ## `likes`

@@ -32,6 +32,8 @@
         genre: "pop",
         private: true,
         user_id: 1, 
+        likes: 15,
+        track_comments: [0, 1, 2, 3, 4, 5],
       },
       13: {
         id: 13,
@@ -41,6 +43,8 @@
         genre: "none",
         private: false,
         user_id: 3,
+        likes: 10,
+        track_comments: [10, 11, 12, 13, 14],
       },
     },
 
