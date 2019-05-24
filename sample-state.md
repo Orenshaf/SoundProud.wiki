@@ -7,19 +7,23 @@
         id: 1,
         username: "orenshaf",
         imageUrl: "https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/09/12/11/naturo-monkey-selfie.jpg?w968h681",
-        tracks: [44, 36]
+        tracks: [44, 36],
+        liked_tracks: [15, 22]
       },
       2: {
         id: 2,
         username: "eric",
         imageUrl: "https://theadsgroup.com/content/uploads/2012/12/unicorn-wallpaper.jpg",
-        tracks: []
+        tracks: [],
+        liked_tracks: []
+
       },
       3: {
         id: 3,
         username: "migratingClock",
         imageUrl: null,
-        tracks: [13]
+        tracks: [13],
+        liked_tracks: [36]
       },
     },
 
@@ -54,18 +58,21 @@
         body: "sick",
         track_id: 1, //not sure if i need this either because I'll only get all the comments once i have the track
         track_time: 02:40,
+        comment_replies: [1, 2, 3]
       },
       2: {
         id: 2,
         body: "amazing",
         track_id: 1,
         track_time: 00:42,
+        comment_replies: [45]
       },
       3: {
         id: 300,
         body: "ehh",
         track_id: 1,
         track_time: 01:13,
+        comment_replies: []
       },
     },
 
@@ -90,7 +97,7 @@
   errors: {
     login: ["That profile url does not exist", "This password is incorrect."],
     signup: ["Enter a valid email address or profile URL.", "Enter a password."]
-    trackForm: ["Track title cannot be blank", "Track id cannot be blank"],
+    trackForm: ["Enter a title"],
   },
 
   session: { currentUserId: 25 }

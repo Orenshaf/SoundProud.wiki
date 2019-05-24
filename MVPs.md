@@ -29,14 +29,16 @@ SoundProud, a Soundcloud clone, is a music and audio platform that allows users 
 ### 6. User Pages (06/05/2019, 2 days)
   + Users can see their liked tracks, albums, playlists, and reposts
 
-### 7. Wave Form (BONUS!)
+### 7. Production README (06/06/2019, 0.5 days)
+
+***
+### BONUSES 
+
+### Wave Form (BONUS!)
   + Tracks have wave forms
 
-### 8. Playlists (BONUS!)
+### Playlists (BONUS!)
   + Logged in users can make playlists
   
-### 9. Likes (BONUS!)
+### Likes (BONUS!)
   + Logged in users can like a track which adds it to their page
-
-
-### FINALLY. Production README (06/06/2019, 0.5 days)
