@@ -14,18 +14,25 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/homepage`
++ `/discover` - homepage
   + `LikedTracksIndex`
-    + `LikedTracksIndexItem`
+    + `TracksIndexItem`
++ `/you/library` - also /likes, /playlists, and /albums
+  + `RecentlyPlayed`
+    + `TracksIndexItem`
+  + `LikedTracksIndex`
+    + `TracksIndexItem`
+  + `Playlists`
+    + `PlaylistItem`
 + `/upload`
-    + `/uploadTrackForm`
+  + `/uploadTrackForm`
 + `/users/:userId`
   + `ProfileComponent`
   + `AllIndex`
     + `TracksIndexItem`
     + `AlbumsIndexItem`
     + `PlaylistsIndexItem`
-+ `/users/:userId/tracks`
++ `/users/:userId/tracks` - also /albums and /playlists
   + `TracksIndex`
     + `TracksIndexItem`
 + `/users/:userId/:trackId`
