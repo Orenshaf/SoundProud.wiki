@@ -21,16 +21,17 @@
 + `PATCH /api/tracks/:id` - edit a track
 + `DELETE /api/tracks/:id` - remove a track
 
-### `track comments`
+### `comments`
++ `GET /api/comments` - gets all comments 
 + `POST /api/comments` - creates a comment 
 + `DELETE /api/comments/:id` - remove a comment
 
-### `comment replies`
-+ `POST /api/replies` - creates a reply
-+ `DELETE /api/replies/:id` - remove a reply
+***
+###BONUS!
 
 ### `likes`
-+ `POST /api/tracks/:track_id/likes` - like a track
-+ `DELETE /api/tracks/:track_id/likes` - unlike a track
++ `GET /api/likes` - gets all likes 
++ `POST /api/likes` - like a track
++ `DELETE /api/likes` - unlike a track
 
-Note: track comments, comment replies and likes does not include a `GET` route because we will have these routes render the `api/tracks/show.json.jbuilder` view. See [Sample State](sample-state).3
+Note: comments and likes do not include a `GET` route because we will have these routes render the `api/tracks/show.json.jbuilder` view. See [Sample State](sample-state).3
