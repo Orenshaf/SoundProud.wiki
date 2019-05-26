@@ -4,7 +4,7 @@ Welcome to the SoundProud wiki!
 
 [Bluebird Live]()
 
-+ [MVP list](mvps)
++ [MVPs](mvps)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
