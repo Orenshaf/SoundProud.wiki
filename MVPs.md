@@ -15,8 +15,6 @@ SoundProud, a Soundcloud clone, is a music and audio platform that allows users 
     + Search bar to search users/tracks
     + Sign in button that renders sign in form
     + Sign up button that renders sign up form 
-    + Upload button
-    + `...` widget
   + Navbar when logged in: 
     +  Link image of SoundProud logo and home button linking back to homepage 
     +  Library button linking to users track index
