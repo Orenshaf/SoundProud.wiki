@@ -2,7 +2,7 @@ Welcome to the SoundProud wiki!
 
 # SoundProud Design Documents
 
-[Bluebird Live]()
+[SoundProud Live]()
 
 + [MVPs](mvps)
 + [Schema](schema)
